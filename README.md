@@ -1,24 +1,51 @@
 # Hi, I'm Varad Bhoir
 
-**ENTC engineer** working across embedded systems, signal processing, communication and computer vision.
+**ENTC engineer** working across chip design, embedded systems, signal processing, communication and computer vision.
 
-## Embedded, DSP and communication
+How to run the projects: [user guide (PDF)](ENTC_Projects_User_Guide.pdf)
+
+## VLSI and chip design
 | Project | What it does |
 |---|---|
-| [GhostLink STM32](https://github.com/varad2343/ghostlink-stm32) (team) | Bare-metal C reliable file transfer over UART with CRC-32 and Go-Back-N; 98.2 % of the line rate on a NUCLEO-G0B1RE |
-| [ECG QRS Detector](https://github.com/varad2343/ecg-qrs-detector) | Heartbeat detection DSP chain with noise benchmarks on synthetic ECG |
-| [Digital Comm BER Simulator](https://github.com/varad2343/digital-comm-ber-sim) | BPSK, QPSK, 16-QAM over AWGN and Rayleigh channels, checked against theory |
+| [riscv-pipeline-cpu](https://github.com/varad2343/riscv-pipeline-cpu) | Five-stage RV32I processor |
+| [riscv-verification](https://github.com/varad2343/riscv-verification) | Verification environment with coverage and bug injection |
+| [atpg-fault-simulator](https://github.com/varad2343/atpg-fault-simulator) | Fault simulation and test pattern generation |
+| [cnn-accelerator](https://github.com/varad2343/cnn-accelerator) | CNN inference engine in Verilog |
+| [fir-filter-verilog](https://github.com/varad2343/fir-filter-verilog) | Pipelined FIR filter |
+| [serial-ip-cores-verilog](https://github.com/varad2343/serial-ip-cores-verilog) | Async FIFO, UART, SPI |
 
-## Computer vision and software
+## Embedded and automotive
 | Project | What it does |
 |---|---|
-| [ProctorLens](https://github.com/varad2343/proctor-lens-) | Turns webcam video into time-stamped, explainable exam events |
-| [PCB Defect Detection](https://github.com/varad2343/pcb-defect-detection) | Finds six PCB defect classes, with a Streamlit app and an honest evaluation report |
-| [PDF to Markdown Desktop](https://github.com/varad2343/pdf-to-markdown-desktop) | Windows app that converts PDFs into clean Markdown |
+| [ghostlink-stm32](https://github.com/varad2343/ghostlink-stm32) | Reliable UART file transfer on STM32 (team) |
+| [failsafe-bootloader](https://github.com/varad2343/failsafe-bootloader) | Power-fail-safe A/B update logic (STM32 port not yet run on hardware) |
+| [stm32-mini-rtos](https://github.com/varad2343/stm32-mini-rtos) | Preemptive kernel (not yet run on hardware) |
+| [uds-diagnostic-server](https://github.com/varad2343/uds-diagnostic-server) | Car diagnostics over ISO-TP, simulated link |
+| [can-timing-analysis](https://github.com/varad2343/can-timing-analysis) | CAN response-time analysis |
+
+## Communication, DSP and RF
+| Project | What it does |
+|---|---|
+| [ofdm-receiver](https://github.com/varad2343/ofdm-receiver) | OFDM receiver with fixed-point FFT |
+| [mimo-detection](https://github.com/varad2343/mimo-detection) | MIMO detectors up to maximum likelihood |
+| [digital-comm-ber-sim](https://github.com/varad2343/digital-comm-ber-sim) | Modulation error rates |
+| [ecg-qrs-detector](https://github.com/varad2343/ecg-qrs-detector) | Heartbeat detection |
+| [antenna-rf-toolkit](https://github.com/varad2343/antenna-rf-toolkit) | Antenna and RF design |
+| [fdtd-maxwell](https://github.com/varad2343/fdtd-maxwell) | Electromagnetic wave solver |
+
+## Hardware, control, data and software
+| Project | What it does |
+|---|---|
+| [i2c-sensor-pcb](https://github.com/varad2343/i2c-sensor-pcb) | Scripted KiCad sensor board |
+| [self-balancing-robot-sim](https://github.com/varad2343/self-balancing-robot-sim) | LQR, PID and Kalman filter |
+| [sensor-data-pipeline](https://github.com/varad2343/sensor-data-pipeline) | Sensor data into SQL reports |
+| [proctor-lens-](https://github.com/varad2343/proctor-lens-) | Explainable webcam exam monitoring |
+| [pcb-defect-detection](https://github.com/varad2343/pcb-defect-detection) | PCB defect detection |
+| [pdf-to-markdown-desktop](https://github.com/varad2343/pdf-to-markdown-desktop) | PDF to Markdown desktop app |
 
 ## Team contributions
 - [Clindoc2FHIR](https://github.com/nobody294469/Clindoc2FHIR): clinical documents to HL7 FHIR with an audit trail
 - [Vortexa / LearnLoop AI](https://github.com/GaneshPokharkar/Vortexa): physics tutor that diagnoses misconceptions
 
 ## Tools
-Embedded C · STM32 · Python · NumPy / SciPy · OpenCV · TypeScript · React
+Verilog · Embedded C · STM32 · Python · NumPy / SciPy · KiCad · OpenCV · TypeScript · React
