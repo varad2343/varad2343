@@ -43,6 +43,11 @@ How to run the projects: [user guide (PDF)](ENTC_Projects_User_Guide.pdf)
 | [pcb-defect-detection](https://github.com/varad2343/pcb-defect-detection) | PCB defect detection |
 | [pdf-to-markdown-desktop](https://github.com/varad2343/pdf-to-markdown-desktop) | PDF to Markdown desktop app |
 
+## Claude skills
+| Project | What it does |
+|---|---|
+| [claude-skills](https://github.com/varad2343/claude-skills) | Four Blender workflows: mesh enhancement, camera animation, image-to-3D, product studio |
+
 ## Team contributions
 - [Clindoc2FHIR](https://github.com/nobody294469/Clindoc2FHIR): clinical documents to HL7 FHIR with an audit trail
 - [Vortexa / LearnLoop AI](https://github.com/GaneshPokharkar/Vortexa): physics tutor that diagnoses misconceptions
