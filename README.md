@@ -39,6 +39,7 @@ How to run the projects: [user guide (PDF)](ENTC_Projects_User_Guide.pdf)
 | [i2c-sensor-pcb](https://github.com/varad2343/i2c-sensor-pcb) | Scripted KiCad sensor board |
 | [self-balancing-robot-sim](https://github.com/varad2343/self-balancing-robot-sim) | LQR, PID and Kalman filter |
 | [iot-cold-chain-monitor](https://github.com/varad2343/iot-cold-chain-monitor) | Cold-chain dashboard with alerts (simulated sensors) |
+| [urbanpulse-smart-city](https://github.com/varad2343/urbanpulse-smart-city) | Smart-city dashboard prototype with AI assistant (sample data) |
 | [os-algorithm-visualizer](https://github.com/varad2343/os-algorithm-visualizer) | CPU, memory and disk scheduling visualizer |
 | [sensor-data-pipeline](https://github.com/varad2343/sensor-data-pipeline) | Sensor data into SQL reports |
 | [proctor-lens-](https://github.com/varad2343/proctor-lens-) | Explainable webcam exam monitoring |
