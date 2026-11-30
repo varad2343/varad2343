@@ -54,6 +54,11 @@ How to run the projects: [user guide (PDF)](ENTC_Projects_User_Guide.pdf)
 |---|---|
 | [claude-skills](https://github.com/varad2343/claude-skills) | Four Blender workflows: mesh enhancement, camera animation, image-to-3D, product studio |
 
+## More projects
+| Project | What it does |
+|---|---|
+| [axi-lite-peripheral-subsystem](https://github.com/varad2343/axi-lite-peripheral-subsystem) | AXI4-Lite peripheral subsystem in Verilog: GPIO, timer, interrupt controller, protocol checks |
+
 ## Team contributions
 - [Clindoc2FHIR](https://github.com/nobody294469/Clindoc2FHIR): clinical documents to HL7 FHIR with an audit trail
 - [Vortexa / LearnLoop AI](https://github.com/GaneshPokharkar/Vortexa): physics tutor that diagnoses misconceptions
