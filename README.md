@@ -11,6 +11,8 @@ How to run the projects: [user guide (PDF)](ENTC_Projects_User_Guide.pdf)
 | [riscv-verification](https://github.com/varad2343/riscv-verification) | Verification environment with coverage and bug injection |
 | [atpg-fault-simulator](https://github.com/varad2343/atpg-fault-simulator) | Fault simulation and test pattern generation |
 | [cnn-accelerator](https://github.com/varad2343/cnn-accelerator) | CNN inference engine in Verilog |
+| [ecc-secded-pynq](https://github.com/varad2343/ecc-secded-pynq) | ECC memory with fault injection on PYNQ-Z2 (team) |
+| [ecc-memory-engine](https://github.com/varad2343/ecc-memory-engine) | ECC engine with scrubbing, error log and APB interface |
 | [fir-filter-verilog](https://github.com/varad2343/fir-filter-verilog) | Pipelined FIR filter |
 | [serial-ip-cores-verilog](https://github.com/varad2343/serial-ip-cores-verilog) | Async FIFO, UART, SPI |
 
@@ -20,6 +22,7 @@ How to run the projects: [user guide (PDF)](ENTC_Projects_User_Guide.pdf)
 | [ghostlink-stm32](https://github.com/varad2343/ghostlink-stm32) | Reliable UART file transfer on STM32 (team) |
 | [failsafe-bootloader](https://github.com/varad2343/failsafe-bootloader) | Power-fail-safe A/B update logic (STM32 port not yet run on hardware) |
 | [stm32-mini-rtos](https://github.com/varad2343/stm32-mini-rtos) | Preemptive kernel (not yet run on hardware) |
+| [esd-lpc22xx-labs](https://github.com/varad2343/esd-lpc22xx-labs) | ARM7 interrupt and clock lab programs |
 | [uds-diagnostic-server](https://github.com/varad2343/uds-diagnostic-server) | Car diagnostics over ISO-TP, simulated link |
 | [can-timing-analysis](https://github.com/varad2343/can-timing-analysis) | CAN response-time analysis |
 
