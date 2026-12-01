@@ -65,6 +65,7 @@ How to run the projects: [user guide (PDF)](ENTC_Projects_User_Guide.pdf)
 | [cache-controller-verilog](https://github.com/varad2343/cache-controller-verilog) | Two-way set-associative write-back cache in Verilog, checked against a Python model |
 | [viterbi-decoder](https://github.com/varad2343/viterbi-decoder) | Convolutional encoder and Viterbi decoder in Python and Verilog |
 | [imu-attitude-fusion](https://github.com/varad2343/imu-attitude-fusion) | IMU orientation filters in C, evaluated on synthetic data |
+| [lora-css-modem](https://github.com/varad2343/lora-css-modem) | LoRa-like chirp spread spectrum modem simulation (not LoRaWAN compatible) |
 
 ## Team contributions
 - [Clindoc2FHIR](https://github.com/nobody294469/Clindoc2FHIR): clinical documents to HL7 FHIR with an audit trail
