@@ -60,6 +60,7 @@ How to run the projects: [user guide (PDF)](ENTC_Projects_User_Guide.pdf)
 | [axi-lite-peripheral-subsystem](https://github.com/varad2343/axi-lite-peripheral-subsystem) | AXI4-Lite peripheral subsystem in Verilog: GPIO, timer, interrupt controller, protocol checks |
 | [edge-vibration-fault-classifier](https://github.com/varad2343/edge-vibration-fault-classifier) | Motor fault classifier with bit-exact int8 inference in C, on synthetic vibration data |
 | [battery-soc-estimator](https://github.com/varad2343/battery-soc-estimator) | Lithium cell state-of-charge estimation with an extended Kalman filter (simulation) |
+| [fmcw-radar-processing](https://github.com/varad2343/fmcw-radar-processing) | FMCW radar range-Doppler processing and CFAR detection (simulation) |
 
 ## Team contributions
 - [Clindoc2FHIR](https://github.com/nobody294469/Clindoc2FHIR): clinical documents to HL7 FHIR with an audit trail
