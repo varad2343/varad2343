@@ -62,6 +62,7 @@ How to run the projects: [user guide (PDF)](ENTC_Projects_User_Guide.pdf)
 | [battery-soc-estimator](https://github.com/varad2343/battery-soc-estimator) | Lithium cell state-of-charge estimation with an extended Kalman filter (simulation) |
 | [fmcw-radar-processing](https://github.com/varad2343/fmcw-radar-processing) | FMCW radar range-Doppler processing and CFAR detection (simulation) |
 | [modbus-rtu-slave](https://github.com/varad2343/modbus-rtu-slave) | Portable Modbus RTU slave in C with host tests |
+| [cache-controller-verilog](https://github.com/varad2343/cache-controller-verilog) | Two-way set-associative write-back cache in Verilog, checked against a Python model |
 
 ## Team contributions
 - [Clindoc2FHIR](https://github.com/nobody294469/Clindoc2FHIR): clinical documents to HL7 FHIR with an audit trail
